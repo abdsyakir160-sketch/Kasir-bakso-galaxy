@@ -1,0 +1,22 @@
+{
+  "name": "Kasir Bakso Galaxy Darrosah",
+  "short_name": "Bakso Galaxy",
+  "description": "Sistem Kasir Point of Sale Bakso Galaxy Darrosah",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0e14",
+  "theme_color": "#b02010",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/Fk3GD3p/image.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.ibb.co/Fk3GD3p/image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
